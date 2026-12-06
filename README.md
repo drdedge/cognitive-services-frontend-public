@@ -1,5 +1,7 @@
 # Cognitive Services Frontend
 
+> **Status: retired (2025).** Kept for reference; not maintained.
+
 A unified web interface for Azure Cognitive Services including Document Intelligence, Translation, and Transcription services. Built with Vue 3/Tailwind CSS frontend and Python/FastAPI backend.
 
 ## Project Overview
